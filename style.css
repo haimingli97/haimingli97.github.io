@@ -299,6 +299,7 @@ ol.ai-flow li:not(:last-child)::after {
 
 .acue-course { display: grid; grid-template-columns: 6.5rem 1fr; gap: 0 1.1rem; align-items: start; margin-bottom: 1rem; }
 .acue-course img { width: 6.5rem; height: auto; display: block; }
+.acue-course p.acue-label { margin: 0.2rem 0 0.35rem; font-size: 0.95rem; }
 .acue-course p { margin-bottom: 0.5rem; }
 ul.modules { margin: 0; padding: 0; list-style: none; columns: 2; column-gap: 1.2rem; font-size: 0.9rem; color: var(--muted); }
 ul.modules li { break-inside: avoid; padding-left: 0.9rem; position: relative; margin-bottom: 0.15rem; line-height: 1.4; }
